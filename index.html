@@ -34,8 +34,17 @@
 </section>
 <section id="sport" class="page">
   <div class="section-head"><h2>Спорт</h2><span class="muted">В своём темпе</span></div>
-  <div class="card sport-card"><div class="sport-icon">🏃</div><h3>Движение сегодня</h3><p>Начни с прогулки или короткой тренировки.</p><div class="counter"><button id="minusWorkout">−</button><strong id="workouts">0</strong><button id="plusWorkout">+</button></div><small>Тренировок отмечено за всё время</small></div>
-  <div class="card"><h3>Простой план</h3><ul class="plan"><li>10–20 минут прогулки</li><li>Лёгкая разминка</li><li>Растяжка без боли</li><li>Отдых и восстановление</li></ul></div>
+  <div class="card sport-card"><div class="sport-icon">🏋️</div><h3>Тренировка сегодня</h3><p>Записывай полноценные занятия спортом и следи за регулярностью.</p>
+    <div class="workout-form">
+      <label>Тип тренировки<select id="workoutType"><option>Силовая тренировка</option><option>Кардио</option><option>Тренировка дома</option><option>Растяжка / мобильность</option><option>Плавание</option><option>Другое</option></select></label>
+      <label>Длительность, минут<input id="workoutMinutes" type="number" min="1" max="600" inputmode="numeric" placeholder="Например, 45"></label>
+      <label>Комментарий (необязательно)<input id="workoutNote" type="text" maxlength="100" placeholder="Например, ноги и пресс"></label>
+      <button class="primary" id="logWorkout">Записать тренировку</button>
+    </div>
+    <div class="workout-summary"><div><strong id="workouts">0</strong><small>тренировок всего</small></div><div><strong id="workoutTotalMinutes">0</strong><small>минут занятий</small></div></div>
+  </div>
+  <div class="section-head"><h3>История тренировок</h3></div><div id="workoutHistory" class="stack"></div>
+  <div class="card"><h3>Варианты занятий</h3><ul class="plan"><li>Силовая: упражнения на основные группы мышц</li><li>Кардио: велосипед, беговая дорожка или эллипс</li><li>Домашняя: приседания, отжимания, планка</li><li>Мобильность: мягкая растяжка и восстановление</li></ul></div>
 </section>
 <section id="goals" class="page">
   <div class="section-head"><h2>Цели на 90 дней</h2></div>
